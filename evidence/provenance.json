@@ -1,0 +1,27 @@
+{
+  "source_id": "shopify-pricerule-2026-10-v1",
+  "notice": "https://shopify.dev/changelog/posts/remove-pricerule-from-draft-order-discount-warning",
+  "schemas": {
+    "source": {
+      "path": "source.json",
+      "sha256": "db22da56af9ccc824df790529b52a22018769ed7c0b220dc55ab4aed5dd05a3a",
+      "requested_version": "2026-07",
+      "served_version": null,
+      "retrieved_at_utc": "2026-12-01T10:54:35.091955+00:00",
+      "source_url": "https://shopify.dev/admin-graphql-direct-proxy/2026-07",
+      "provenance_kind": "official_documentation_proxy_capture"
+    },
+    "target": {
+      "path": "target.json",
+      "sha256": "80db944078dd1c7ad6ba03822e40b7663ddb57930e49c9536d9ee0592cb1d752",
+      "requested_version": "2026-10",
+      "served_version": null,
+      "retrieved_at_utc": "2026-12-01T10:54:39.980475+00:00",
+      "source_url": "https://shopify.dev/admin-graphql-direct-proxy/2026-10",
+      "provenance_kind": "official_documentation_proxy_capture"
+    }
+  },
+  "served_versions": "unknown; no X-Shopify-API-Version header returned",
+  "authentication": "none; official documentation proxy, not customer store",
+  "bundle_sha256": "a9966a7d2021425052779c13eede78264bb2aeff98c639849d92c0df7a6b1d2f"
+}
