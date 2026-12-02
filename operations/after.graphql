@@ -1,0 +1,13 @@
+mutation CalculateDraftReplacement($input: DraftOrderInput!) {
+  draftOrderCalculate(input: $input) {
+    calculatedDraftOrder {
+      warnings {
+        ... on DraftOrderDiscountNotAppliedWarning {
+          discountTitle
+          discountCode
+        }
+      }
+    }
+    userErrors { field message }
+  }
+}
