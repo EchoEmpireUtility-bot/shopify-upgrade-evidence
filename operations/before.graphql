@@ -1,0 +1,12 @@
+mutation CalculateDraftLegacy($input: DraftOrderInput!) {
+  draftOrderCalculate(input: $input) {
+    calculatedDraftOrder {
+      warnings {
+        ... on DraftOrderDiscountNotAppliedWarning {
+          priceRule { title }
+        }
+      }
+    }
+    userErrors { field message }
+  }
+}
