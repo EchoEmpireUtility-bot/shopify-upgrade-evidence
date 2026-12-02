@@ -1,0 +1,15 @@
+{
+  "requested_version": "2026-10",
+  "served_version": null,
+  "source_url": "https://shopify.dev/admin-graphql-direct-proxy/2026-10",
+  "requested_at_utc": "2026-12-01T10:54:39.980475+00:00",
+  "method": "POST",
+  "authentication": "none",
+  "request_sha256": "4799274b578160f0c2e62e5247ac920f68901725fb7dee172843a9f2f3dbf5e1",
+  "provenance_kind": "official_documentation_proxy_capture",
+  "http_status": 200,
+  "final_url": "https://shopify.dev/admin-graphql-direct-proxy/2026-10",
+  "sha256": "80db944078dd1c7ad6ba03822e40b7663ddb57930e49c9536d9ee0592cb1d752",
+  "bytes": 6934457,
+  "elapsed_seconds": 3.871735645981971
+}
