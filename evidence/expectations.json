@@ -1,0 +1,12 @@
+{
+  "authorship": "Expected statuses specified from the official field-removal notice before evaluating output; same operator, no independent authorship claim",
+  "checks": {
+    "legacy_source_valid": true,
+    "legacy_target_rejects_priceRule": true,
+    "replacement_both_valid": true,
+    "two_operations_exact_coverage": true,
+    "unknown_served_versions_prevent_readiness": true,
+    "packaged_independent_gate_rejects_unknown": true
+  },
+  "source_id": "shopify-pricerule-2026-10-v1"
+}
