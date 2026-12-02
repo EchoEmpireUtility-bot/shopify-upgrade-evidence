@@ -1,0 +1,49 @@
+{
+  "readiness": "unknown",
+  "submitted_count": 2,
+  "discovered_count": 2,
+  "assessed_count": 2,
+  "unknowns": [
+    "source: served version unknown or differs from requested version; obtain response version evidence",
+    "target: served version unknown or differs from requested version; obtain response version evidence"
+  ],
+  "results": [
+    {
+      "operation_name": "CalculateDraftLegacy",
+      "versions": {
+        "source": {
+          "status": "valid",
+          "errors": [],
+          "deprecated_fields": [
+            {
+              "field": "DraftOrderDiscountNotAppliedWarning.priceRule",
+              "reason": "Use discountCode and discountTitle instead. This field will be removed in 2026-10."
+            }
+          ]
+        },
+        "target": {
+          "status": "invalid",
+          "errors": [
+            "Cannot query field 'priceRule' on type 'DraftOrderDiscountNotAppliedWarning'.\n\nGraphQL request:6:11\n5 |         ... on DraftOrderDiscountNotAppliedWarning {\n6 |           priceRule { title }\n  |           ^\n7 |         }"
+          ],
+          "deprecated_fields": []
+        }
+      }
+    },
+    {
+      "operation_name": "CalculateDraftReplacement",
+      "versions": {
+        "source": {
+          "status": "valid",
+          "errors": [],
+          "deprecated_fields": []
+        },
+        "target": {
+          "status": "valid",
+          "errors": [],
+          "deprecated_fields": []
+        }
+      }
+    }
+  ]
+}
